@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aires de Paz - Funeraria</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #2c3e50, #34495e);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.2rem; opacity: 0.9; }
+
+    nav {
+      background: #2c3e50;
+      padding: 0.7rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+    }
+    nav a:hover { color: #f1c40f; }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      color: #2c3e50;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .historia, .ubicacion, .contacto {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 2rem;
+    }
+
+    .imagen-historia, .imagen-ubicacion {
+      display: flex;
+      justify-content: center;
+      margin: 1rem 0 2rem;
+    }
+
+    .imagen-historia img, .imagen-ubicacion img {
+      max-width: 90%;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      color: #2c3e50;
+      margin: 1rem;
+    }
+
+    .card p {
+      padding: 0 1rem 1.5rem;
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 1rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    input, textarea, button {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #2c3e50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover { background: #f1c40f; color: #2c3e50; }
+
+    .social {
+      text-align: center;
+      margin-top: 1rem;
+    }
+
+    .social a {
+      margin: 0 10px;
+      display: inline-block;
+    }
+
+    .social img {
+      width: 35px;
+      height: 35px;
+      transition: transform 0.3s;
+    }
+    .social img:hover { transform: scale(1.2); }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>Aires de Paz</h1>
+    <p>Funeraria - Dignidad y Respeto en cada servicio</p>
+  </header>
+
+  <!-- NAVEGACIÓN -->
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- HISTORIA -->
+  <section id="historia">
+    <h2>Nuestra Historia</h2>
+    <p class="historia">
+      La funeraria <strong>Aires de Paz</strong> nació en Guayaquil en 2022 gracias al Sr. Jaime Sánchez Farías.  
+      Nuestra misión es brindar un servicio accesible, humano y digno para acompañar a las familias en los momentos más difíciles.
+    </p>
+    <div class="imagen-historia">
+      <img src="https://images.unsplash.com/photo-1582719478176-3a2c1a3dbd30" alt="Historia Funeraria">
+    </div>
+  </section>
+
+  <!-- UBICACIÓN -->
+  <section id="ubicacion">
+    <h2>Ubicación</h2>
+    <p class="ubicacion">
+      Estamos en Guayaquil, sector Colinas de la Alborada Norte.  
+      Nuestra sede fue diseñada para brindar serenidad, apoyo y respeto a cada familia.
+    </p>
+    <div class="imagen-ubicacion">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Ubicación Funeraria">
+    </div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d997.3125502062185!2d-79.889076!3d-2.142656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d73e4f5c77cf7%3A0x1d1f7460f60c6379!2sColinas%20de%20la%20Alborada%2C%20Guayaquil!5e0!3m2!1ses!2sec!4v1691788000000!5m2!1ses!2sec"></iframe>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Servicio Tradicional">
+        <h3>Servicio Funeral Tradicional</h3>
+        <p>Cofre Mortuorio de madera sencilla, transporte, retiro del fallecido, formolización 24h y 2 arreglos florales naturales.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1582719478186-5f48f44fca8a" alt="Servicio Clásico">
+        <h3>Servicio Funeral Clásico</h3>
+        <p>Cofre metálico, traslado, retiro hospitalario, formolización 24h y 3 arreglos florales naturales.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1526948128573-703ee1aeb6fa" alt="Servicio Moderno">
+        <h3>Servicio Funeral Moderno</h3>
+        <p>Cofre tallado en madera, traslado a domicilio, retiro dentro o fuera de la ciudad, formolización y 4 arreglos florales.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1559511260-89c5f8e5c0b4" alt="Servicio Exclusivo">
+        <h3>Servicio Funeral Exclusivo</h3>
+        <p>Cofre exclusivo, traslado completo, maquillaje, arreglos florales, mesa de café y servicio de réquiem.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p class="contacto">Déjanos tu mensaje y te responderemos lo más pronto posible.</p>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <div class="social">
+      <p>Síguenos en redes sociales:</p>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>&copy; 2025 Aires de Paz - Funeraria</p>
+    <p>Guayaquil - Colinas de la Alborada Norte</p>
+  </footer>
+
+</body>
+</html>
